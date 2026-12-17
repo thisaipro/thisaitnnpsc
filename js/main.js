@@ -74,6 +74,9 @@
     $$("[data-directions]").forEach(function (el) { el.href = "https://www.google.com/maps/dir/?api=1&destination=" + encodeURIComponent(CFG.MAPS_QUERY || "Erode"); });
     var map = $("[data-map]"); if (map) map.src = CFG.MAPS_EMBED_SRC ? CFG.MAPS_EMBED_SRC : "https://www.google.com/maps?q=" + encodeURIComponent(CFG.MAPS_QUERY || "Erode") + "&output=embed";
     $$("[data-year]").forEach(function (el) { el.textContent = new Date().getFullYear(); });
+    // Test Series CTAs -> external platform (thisai.pro), configurable in config.js
+    var tsUrl = CFG.TEST_SERIES_URL;
+    if (tsUrl) { $$("[data-ts-link]").forEach(function (el) { el.href = tsUrl; el.target = "_blank"; el.rel = "noopener"; }); }
   }
   function bindSeats() {
     var el = $("[data-seats]"); if (!el) return;
