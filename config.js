@@ -42,6 +42,12 @@ window.THISAI_CONFIG = {
   /* --- 3. LEAD-MAGNET LINK (hosted PDF, auto-sent after capture) --- */
   LEAD_MAGNET_LINK: "https://thisai.pro/REPLACE_ME/group4-2024-solved-tamil.pdf", // [confirm]
 
+  /* --- 3b. TEST SERIES — external platform (thisai.pro) ---------------------
+     Every "Test Series" button on the site opens this URL in a new tab.
+     The actual diagnostics / test engine lives on thisai.pro, not here.
+     Change it in one place and every Test Series CTA follows. */
+  TEST_SERIES_URL: "https://www.thisai.pro/me/diagnostics",
+
   /* --- 4. KEY DATES --- */
   COUNTDOWN_ISO:   "2026-11-02T09:00:00+05:30",  // home hero countdown = Batch 1 start
   TEST_SERIES_ISO: "2026-10-20T09:00:00+05:30",  // Group 4 Test Series
